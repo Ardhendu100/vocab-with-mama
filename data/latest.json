@@ -1,23 +1,22 @@
 {
-  "date": "2026-11-30",
-  "word": "delivery",
+  "date": "2026-12-02",
+  "word": "reject",
   "lesson": {
-    "word": "delivery",
-    "pronunciation": "duh-LIV-uh-ree",
-    "meaning": "The act of bringing goods or services to a place or person, or the way a speech, presentation, or message is given.",
+    "word": "reject",
+    "pronunciation": "ri-jekt",
+    "meaning": "To say no to an offer, idea, or application, or to refuse to accept something.",
     "examples": [
-      "The delivery of our new office furniture is scheduled for next Tuesday.",
-      "We need to improve our project delivery timelines to meet client expectations.",
-      "Her clear and confident delivery of the quarterly report impressed everyone in the meeting.",
-      "Many restaurants now offer free delivery services for online orders.",
-      "Could you please track the delivery status of the urgent package?"
+      "The manager had to reject the proposal because of budget issues.",
+      "Unfortunately, the client decided to reject our design.",
+      "We cannot reject this feedback without discussing it in the meeting.",
+      "HR had to reject a few resumes that did not match the job requirements.",
+      "Please do not reject my idea before hearing all the details."
     ],
     "synonyms": [
-      "shipment",
-      "dispatch",
-      "conveyance",
-      "presentation"
+      "decline",
+      "refuse",
+      "turn down"
     ],
-    "memory_tip": "Think of 'delivery' as bringing something – whether it's a package to your door or your ideas to a meeting!"
+    "memory_tip": "Think of 're-' as going back and '-ject' as throwing. When you reject something, you are throwing it back because you don't want it!"
   }
 }
