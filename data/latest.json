@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-02",
-  "word": "reject",
+  "date": "2026-12-03",
+  "word": "conclusion",
   "lesson": {
-    "word": "reject",
-    "pronunciation": "ri-jekt",
-    "meaning": "To say no to an offer, idea, or application, or to refuse to accept something.",
+    "word": "conclusion",
+    "pronunciation": "kun-CLOO-zhun",
+    "meaning": "The end or final result of something, like a meeting, project, or discussion.",
     "examples": [
-      "The manager had to reject the proposal because of budget issues.",
-      "Unfortunately, the client decided to reject our design.",
-      "We cannot reject this feedback without discussing it in the meeting.",
-      "HR had to reject a few resumes that did not match the job requirements.",
-      "Please do not reject my idea before hearing all the details."
+      "Let us bring this meeting to a conclusion.",
+      "We need to reach a conclusion on the budget by tomorrow.",
+      "In conclusion, I want to thank everyone for their hard work.",
+      "We are waiting for the final conclusion from the management team.",
+      "After much discussion, we came to a good conclusion."
     ],
     "synonyms": [
-      "decline",
-      "refuse",
-      "turn down"
+      "end",
+      "result",
+      "decision",
+      "wrap-up"
     ],
-    "memory_tip": "Think of 're-' as going back and '-ject' as throwing. When you reject something, you are throwing it back because you don't want it!"
+    "memory_tip": "Think of 'conclusion' as the happy CLOO-sing (closing) of your discussion or meeting!"
   }
 }
