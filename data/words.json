@@ -113,6 +113,7 @@
     "delivery",
     "reject",
     "conclusion",
-    "protect"
+    "protect",
+    "collaborative"
   ]
 }

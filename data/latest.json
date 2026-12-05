@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-04",
-  "word": "protect",
+  "date": "2026-12-05",
+  "word": "collaborative",
   "lesson": {
-    "word": "protect",
-    "pronunciation": "pruh-TEKT",
-    "meaning": "To keep someone or something safe from harm, damage, or loss.",
+    "word": "collaborative",
+    "pronunciation": "kuh-LAB-uh-ruh-tiv",
+    "meaning": "Working together with others to do a task or achieve a goal.",
     "examples": [
-      "We need to use strong passwords to protect our company data.",
-      "Please wear your safety gear to protect yourself in the factory.",
-      "This new contract will protect our business interests.",
-      "Always back up your important files to protect against computer crashes.",
-      "As team lead, I always try to protect my team from unnecessary stress."
+      "We need a collaborative approach to finish this project on time.",
+      "Our company culture is very friendly and collaborative.",
+      "Thank you for your collaborative effort in the meeting today.",
+      "Let us create a collaborative document where everyone can add their ideas.",
+      "She is a great team player with a very collaborative mindset."
     ],
     "synonyms": [
-      "safeguard",
-      "defend",
-      "secure",
-      "guard"
+      "cooperative",
+      "joint",
+      "team-based"
     ],
-    "memory_tip": "Think of 'pro' (for) and 'tect' (like a tent). You put up a tent to protect yourself from the rain!"
+    "memory_tip": "Think of 'co-labor'—when people labor or work together, it is collaborative!"
   }
 }
