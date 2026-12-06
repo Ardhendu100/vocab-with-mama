@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-05",
-  "word": "collaborative",
+  "date": "2026-12-06",
+  "word": "transform",
   "lesson": {
-    "word": "collaborative",
-    "pronunciation": "kuh-LAB-uh-ruh-tiv",
-    "meaning": "Working together with others to do a task or achieve a goal.",
+    "word": "transform",
+    "pronunciation": "trans-FAORM",
+    "meaning": "To completely change the appearance, form, or character of something or someone, usually for the better.",
     "examples": [
-      "We need a collaborative approach to finish this project on time.",
-      "Our company culture is very friendly and collaborative.",
-      "Thank you for your collaborative effort in the meeting today.",
-      "Let us create a collaborative document where everyone can add their ideas.",
-      "She is a great team player with a very collaborative mindset."
+      "We need to transform our marketing strategy to attract younger clients.",
+      "The new software will completely transform how our team manages daily tasks.",
+      "Regular practice can transform your public speaking skills before the big meeting.",
+      "The manager wants to transform the old office space into a collaborative work area.",
+      "Her positive attitude helped transform the negative atmosphere in the team."
     ],
     "synonyms": [
-      "cooperative",
-      "joint",
-      "team-based"
+      "change",
+      "convert",
+      "modify",
+      "revamp"
     ],
-    "memory_tip": "Think of 'co-labor'—when people labor or work together, it is collaborative!"
+    "memory_tip": "Think of 'trans' (moving across) plus 'form' (shape). When you transform something, you give it a completely new shape or look!"
   }
 }
