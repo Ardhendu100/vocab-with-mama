@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-09",
-  "word": "intervene",
+  "date": "2026-12-10",
+  "word": "outcome",
   "lesson": {
-    "word": "intervene",
-    "pronunciation": "in-ter-VEEN",
-    "meaning": "To step into a situation to help settle an argument, stop a problem, or change the outcome.",
+    "word": "outcome",
+    "pronunciation": "OWT-kum",
+    "meaning": "The final result or effect of an action, meeting, or process.",
     "examples": [
-      "I had to intervene when the two team members started arguing about the project deadline.",
-      "Can you intervene and speak with the client before they cancel the contract?",
-      "The manager had to intervene to resolve the misunderstanding between the departments.",
-      "If the server crash continues, our IT team will intervene immediately.",
-      "Mama always says it is better to intervene early before a small issue becomes a big fight."
+      "We need to wait for the final outcome of the project.",
+      "Are you happy with the outcome of today's client meeting?",
+      "Good preparation usually leads to a positive outcome.",
+      "Let's discuss the expected outcome before starting the task.",
+      "We will know the outcome of the interview by tomorrow."
     ],
     "synonyms": [
-      "step in",
-      "mediate",
-      "get involved",
-      "interfere"
+      "result",
+      "effect",
+      "conclusion"
     ],
-    "memory_tip": "Think of 'enter between'. When you intervene, you enter between two people or problems to help fix them!"
+    "memory_tip": "Think of 'out' (what comes out) and 'come' (the final arrival). The outcome is what finally comes out of a situation!"
   }
 }
