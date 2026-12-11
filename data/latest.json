@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-10",
-  "word": "outcome",
+  "date": "2026-12-11",
+  "word": "enforce",
   "lesson": {
-    "word": "outcome",
-    "pronunciation": "OWT-kum",
-    "meaning": "The final result or effect of an action, meeting, or process.",
+    "word": "enforce",
+    "pronunciation": "in-FORSS",
+    "meaning": "To make sure that people follow a rule, law, or policy.",
     "examples": [
-      "We need to wait for the final outcome of the project.",
-      "Are you happy with the outcome of today's client meeting?",
-      "Good preparation usually leads to a positive outcome.",
-      "Let's discuss the expected outcome before starting the task.",
-      "We will know the outcome of the interview by tomorrow."
+      "We need to enforce the new work-from-home policy starting next Monday.",
+      "The manager tries to enforce deadlines so projects finish on time.",
+      "It is important to enforce safety rules in the office building.",
+      "Can we enforce this rule during all team meetings?",
+      "The security team will enforce the visitor badge policy strictly."
     ],
     "synonyms": [
-      "result",
-      "effect",
-      "conclusion"
+      "apply",
+      "implement",
+      "ensure",
+      "maintain"
     ],
-    "memory_tip": "Think of 'out' (what comes out) and 'come' (the final arrival). The outcome is what finally comes out of a situation!"
+    "memory_tip": "Think of 'enforce' like putting **force** behind a rule to make sure everyone follows it!"
   }
 }
