@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-11",
-  "word": "enforce",
+  "date": "2026-12-12",
+  "word": "information",
   "lesson": {
-    "word": "enforce",
-    "pronunciation": "in-FORSS",
-    "meaning": "To make sure that people follow a rule, law, or policy.",
+    "word": "information",
+    "pronunciation": "in-for-MAY-shun",
+    "meaning": "Facts or details about something or someone.",
     "examples": [
-      "We need to enforce the new work-from-home policy starting next Monday.",
-      "The manager tries to enforce deadlines so projects finish on time.",
-      "It is important to enforce safety rules in the office building.",
-      "Can we enforce this rule during all team meetings?",
-      "The security team will enforce the visitor badge policy strictly."
+      "Could you please share the meeting information with me?",
+      "I need more information before I can make a decision.",
+      "Let me check my computer to get the correct information.",
+      "Please send the product information to the client by evening.",
+      "We got some great market information from the recent survey."
     ],
     "synonyms": [
-      "apply",
-      "implement",
-      "ensure",
-      "maintain"
+      "details",
+      "data",
+      "facts",
+      "details"
     ],
-    "memory_tip": "Think of 'enforce' like putting **force** behind a rule to make sure everyone follows it!"
+    "memory_tip": "Remember, 'information' is an uncountable noun. We say 'piece of information', not 'informations'."
   }
 }
