@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-13",
-  "word": "criteria",
+  "date": "2026-12-15",
+  "word": "audit",
   "lesson": {
-    "word": "criteria",
-    "pronunciation": "kry-TEER-ee-uh",
-    "meaning": "Standards or rules used to make a decision, judge something, or choose the best option.",
+    "word": "audit",
+    "pronunciation": "AW-dit",
+    "meaning": "An official check of financial records or business processes to make sure everything is correct and legal.",
     "examples": [
-      "What are the criteria for selecting the team lead?",
-      "Our project did not meet all the client's criteria.",
-      "We need to list our hiring criteria before interviewing candidates.",
-      "Budget and location are our main criteria for the new office.",
-      "Does this design meet the safety criteria?"
+      "Our company is preparing for the annual tax audit next week.",
+      "The finance team needs to audit these expense reports by tomorrow.",
+      "We had a surprise quality audit in our department this morning.",
+      "Can you please audit this spreadsheet before I send it to the client?",
+      "The manager asked for an internal audit of the project costs."
     ],
     "synonyms": [
-      "standards",
-      "requirements",
-      "guidelines",
-      "conditions"
+      "inspection",
+      "check",
+      "review",
+      "examination"
     ],
-    "memory_tip": "Think of criteria as your checklist. If an idea checks all the boxes, it meets your criteria!"
+    "memory_tip": "Think of 'audit' like audio - just like you listen carefully to an audio track, an audit listens closely to the numbers to make sure they match!"
   }
 }
