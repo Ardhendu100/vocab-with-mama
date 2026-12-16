@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-15",
-  "word": "audit",
+  "date": "2026-12-16",
+  "word": "offset",
   "lesson": {
-    "word": "audit",
-    "pronunciation": "AW-dit",
-    "meaning": "An official check of financial records or business processes to make sure everything is correct and legal.",
+    "word": "offset",
+    "pronunciation": "of-set",
+    "meaning": "To balance or reduce the effect of something by an opposing action or cost.",
     "examples": [
-      "Our company is preparing for the annual tax audit next week.",
-      "The finance team needs to audit these expense reports by tomorrow.",
-      "We had a surprise quality audit in our department this morning.",
-      "Can you please audit this spreadsheet before I send it to the client?",
-      "The manager asked for an internal audit of the project costs."
+      "We can work extra hours today to offset the delay from yesterday.",
+      "The higher salary in this job will offset the cost of daily travel.",
+      "Our team used the savings from the software to offset the extra marketing expenses.",
+      "Can we offset these travel costs by booking economy tickets?",
+      " planting more trees helps to offset carbon emissions."
     ],
     "synonyms": [
-      "inspection",
-      "check",
-      "review",
-      "examination"
+      "balance",
+      "compensate",
+      "counterbalance"
     ],
-    "memory_tip": "Think of 'audit' like audio - just like you listen carefully to an audio track, an audit listens closely to the numbers to make sure they match!"
+    "memory_tip": "Think of a seesaw. When one side goes up, the other side goes down to balance it out. That is your 'offset'!"
   }
 }

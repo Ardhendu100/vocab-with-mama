@@ -123,6 +123,7 @@
     "enforce",
     "information",
     "criteria",
-    "audit"
+    "audit",
+    "offset"
   ]
 }
