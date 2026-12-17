@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-16",
-  "word": "offset",
+  "date": "2026-12-17",
+  "word": "responsive",
   "lesson": {
-    "word": "offset",
-    "pronunciation": "of-set",
-    "meaning": "To balance or reduce the effect of something by an opposing action or cost.",
+    "word": "responsive",
+    "pronunciation": "ri-SPON-siv",
+    "meaning": "Quick to react, reply, or take action when someone speaks or reaches out to you.",
     "examples": [
-      "We can work extra hours today to offset the delay from yesterday.",
-      "The higher salary in this job will offset the cost of daily travel.",
-      "Our team used the savings from the software to offset the extra marketing expenses.",
-      "Can we offset these travel costs by booking economy tickets?",
-      " planting more trees helps to offset carbon emissions."
+      "Please try to be more responsive to client emails.",
+      "Our team is very responsive when urgent issues come up.",
+      "Thanks for being so responsive during today's meeting.",
+      "She is always responsive to new ideas from her colleagues.",
+      "Management needs to be more responsive to employee feedback."
     ],
     "synonyms": [
-      "balance",
-      "compensate",
-      "counterbalance"
+      "quick",
+      "reactive",
+      "attentive",
+      "prompt"
     ],
-    "memory_tip": "Think of a seesaw. When one side goes up, the other side goes down to balance it out. That is your 'offset'!"
+    "memory_tip": "Think of the word 'response'. If you give a fast response, you are responsive!"
   }
 }
