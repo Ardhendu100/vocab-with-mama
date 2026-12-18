@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-17",
-  "word": "responsive",
+  "date": "2026-12-18",
+  "word": "defect",
   "lesson": {
-    "word": "responsive",
-    "pronunciation": "ri-SPON-siv",
-    "meaning": "Quick to react, reply, or take action when someone speaks or reaches out to you.",
+    "word": "defect",
+    "pronunciation": "dee-fekt",
+    "meaning": "A physical or technical problem, fault, or imperfection in something.",
     "examples": [
-      "Please try to be more responsive to client emails.",
-      "Our team is very responsive when urgent issues come up.",
-      "Thanks for being so responsive during today's meeting.",
-      "She is always responsive to new ideas from her colleagues.",
-      "Management needs to be more responsive to employee feedback."
+      "We found a minor defect in the software before the product launch.",
+      "The factory must check every item to ensure there is no manufacturing defect.",
+      "Please report any quality defect to the production team immediately.",
+      "There seems to be a design defect in this table because it wobbles.",
+      "We need to fix this technical defect before our client meeting tomorrow."
     ],
     "synonyms": [
-      "quick",
-      "reactive",
-      "attentive",
-      "prompt"
+      "flaw",
+      "fault",
+      "imperfection",
+      "bug"
     ],
-    "memory_tip": "Think of the word 'response'. If you give a fast response, you are responsive!"
+    "memory_tip": "Think of a 'defect' as a 'de-' (down) 'fect' (fact) — a fact that brings the quality down!"
   }
 }

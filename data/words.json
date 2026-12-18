@@ -125,6 +125,7 @@
     "criteria",
     "audit",
     "offset",
-    "responsive"
+    "responsive",
+    "defect"
   ]
 }
