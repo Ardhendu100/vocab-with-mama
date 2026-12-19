@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-18",
-  "word": "defect",
+  "date": "2026-12-19",
+  "word": "introduction",
   "lesson": {
-    "word": "defect",
-    "pronunciation": "dee-fekt",
-    "meaning": "A physical or technical problem, fault, or imperfection in something.",
+    "word": "introduction",
+    "pronunciation": "in-truh-DUK-shun",
+    "meaning": "The act of starting something new, or telling someone your name and details when you meet for the first time.",
     "examples": [
-      "We found a minor defect in the software before the product launch.",
-      "The factory must check every item to ensure there is no manufacturing defect.",
-      "Please report any quality defect to the production team immediately.",
-      "There seems to be a design defect in this table because it wobbles.",
-      "We need to fix this technical defect before our client meeting tomorrow."
+      "Let's start the meeting with a quick round of introductions.",
+      "I would like to give a brief introduction about my project.",
+      "That was a wonderful introduction to our new team member.",
+      "Could you please send an email introduction to the client?",
+      "My presentation has a strong introduction to grab everyone's attention."
     ],
     "synonyms": [
-      "flaw",
-      "fault",
-      "imperfection",
-      "bug"
+      "opening",
+      "presentation",
+      "beginning",
+      "preface"
     ],
-    "memory_tip": "Think of a 'defect' as a 'de-' (down) 'fect' (fact) — a fact that brings the quality down!"
+    "memory_tip": "Think of 'intro' as entering a room. An introduction is how you enter a conversation, meeting, or book!"
   }
 }
