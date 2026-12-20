@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-19",
-  "word": "introduction",
+  "date": "2026-12-20",
+  "word": "justify",
   "lesson": {
-    "word": "introduction",
-    "pronunciation": "in-truh-DUK-shun",
-    "meaning": "The act of starting something new, or telling someone your name and details when you meet for the first time.",
+    "word": "justify",
+    "pronunciation": "JUS-ti-fy",
+    "meaning": "To give a good reason or explanation for something you did or decided.",
     "examples": [
-      "Let's start the meeting with a quick round of introductions.",
-      "I would like to give a brief introduction about my project.",
-      "That was a wonderful introduction to our new team member.",
-      "Could you please send an email introduction to the client?",
-      "My presentation has a strong introduction to grab everyone's attention."
+      "Can you justify the budget for this new software?",
+      "I need to justify taking leave next week to my manager.",
+      "The results of the test justify our decision to change the strategy.",
+      "She tried to justify her delay, but the client was already upset.",
+      "Let's prepare some data to justify our timeline in the meeting tomorrow."
     ],
     "synonyms": [
-      "opening",
-      "presentation",
-      "beginning",
-      "preface"
+      "explain",
+      "defend",
+      "validate"
     ],
-    "memory_tip": "Think of 'intro' as entering a room. An introduction is how you enter a conversation, meeting, or book!"
+    "memory_tip": "Think of 'justify' as making things 'just' or fair by giving a good reason."
   }
 }
