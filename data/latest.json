@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-20",
-  "word": "justify",
+  "date": "2026-12-21",
+  "word": "simulate",
   "lesson": {
-    "word": "justify",
-    "pronunciation": "JUS-ti-fy",
-    "meaning": "To give a good reason or explanation for something you did or decided.",
+    "word": "simulate",
+    "pronunciation": "SIM-yuh-layt",
+    "meaning": "To create a computer model or pretend to do something to study how it works.",
     "examples": [
-      "Can you justify the budget for this new software?",
-      "I need to justify taking leave next week to my manager.",
-      "The results of the test justify our decision to change the strategy.",
-      "She tried to justify her delay, but the client was already upset.",
-      "Let's prepare some data to justify our timeline in the meeting tomorrow."
+      "Let us simulate the network traffic before we launch the new software.",
+      "We can simulate different market conditions to see how our sales might change.",
+      "The training program will simulate a real customer service call.",
+      "Can we simulate this process to find where the delays happen?",
+      "The software helps us simulate the user experience on mobile phones."
     ],
     "synonyms": [
-      "explain",
-      "defend",
-      "validate"
+      "mimic",
+      "replicate",
+      "model",
+      "copy"
     ],
-    "memory_tip": "Think of 'justify' as making things 'just' or fair by giving a good reason."
+    "memory_tip": "Think of 'SIMULATION' in video games. It copies real life to help you practice safely!"
   }
 }
