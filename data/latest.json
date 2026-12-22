@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-21",
-  "word": "simulate",
+  "date": "2026-12-22",
+  "word": "subsequent",
   "lesson": {
-    "word": "simulate",
-    "pronunciation": "SIM-yuh-layt",
-    "meaning": "To create a computer model or pretend to do something to study how it works.",
+    "word": "subsequent",
+    "pronunciation": "sub-si-kwent",
+    "meaning": "Happening or coming after something else.",
     "examples": [
-      "Let us simulate the network traffic before we launch the new software.",
-      "We can simulate different market conditions to see how our sales might change.",
-      "The training program will simulate a real customer service call.",
-      "Can we simulate this process to find where the delays happen?",
-      "The software helps us simulate the user experience on mobile phones."
+      "We missed the first meeting, but we attended all subsequent meetings.",
+      "Please review this report and share your feedback in subsequent emails.",
+      "The first project was a success, and subsequent projects were even better.",
+      "He made a mistake today and promised to be more careful in subsequent tasks.",
+      "We need to discuss the initial plan and plan the subsequent steps."
     ],
     "synonyms": [
-      "mimic",
-      "replicate",
-      "model",
-      "copy"
+      "following",
+      "later",
+      "next"
     ],
-    "memory_tip": "Think of 'SIMULATION' in video games. It copies real life to help you practice safely!"
+    "memory_tip": "Think of 'sub-sequent' like a sequence (1, 2, 3). Whatever comes next in the sequence is subsequent!"
   }
 }
