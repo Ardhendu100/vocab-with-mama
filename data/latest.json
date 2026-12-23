@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-22",
-  "word": "subsequent",
+  "date": "2026-12-23",
+  "word": "complexity",
   "lesson": {
-    "word": "subsequent",
-    "pronunciation": "sub-si-kwent",
-    "meaning": "Happening or coming after something else.",
+    "word": "complexity",
+    "pronunciation": "kom-PLEK-suh-tee",
+    "meaning": "The state of being made of many different parts, making something hard to understand or deal with.",
     "examples": [
-      "We missed the first meeting, but we attended all subsequent meetings.",
-      "Please review this report and share your feedback in subsequent emails.",
-      "The first project was a success, and subsequent projects were even better.",
-      "He made a mistake today and promised to be more careful in subsequent tasks.",
-      "We need to discuss the initial plan and plan the subsequent steps."
+      "We need to reduce the complexity of this process before presenting it to the client.",
+      "Let us break down the project to handle its complexity easily.",
+      "I understand the complexity of this issue, so let us discuss it step by step.",
+      "The software update will add more features without increasing user complexity.",
+      "Can you explain this technical complexity in simple words for the team?"
     ],
     "synonyms": [
-      "following",
-      "later",
-      "next"
+      "complication",
+      "intricacy",
+      "difficulty"
     ],
-    "memory_tip": "Think of 'sub-sequent' like a sequence (1, 2, 3). Whatever comes next in the sequence is subsequent!"
+    "memory_tip": "Think of 'complexity' as a puzzle with too many pieces. When things get hard to manage because they are connected, that is complexity!"
   }
 }
