@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-23",
-  "word": "complexity",
+  "date": "2026-12-24",
+  "word": "classify",
   "lesson": {
-    "word": "complexity",
-    "pronunciation": "kom-PLEK-suh-tee",
-    "meaning": "The state of being made of many different parts, making something hard to understand or deal with.",
+    "word": "classify",
+    "pronunciation": "klas-uh-fy",
+    "meaning": "To arrange things into groups or categories based on their shared qualities.",
     "examples": [
-      "We need to reduce the complexity of this process before presenting it to the client.",
-      "Let us break down the project to handle its complexity easily.",
-      "I understand the complexity of this issue, so let us discuss it step by step.",
-      "The software update will add more features without increasing user complexity.",
-      "Can you explain this technical complexity in simple words for the team?"
+      "We need to classify these customer feedback emails by department.",
+      "How should we classify the new expenses in our monthly report?",
+      "Can you help me classify the incoming support tickets by priority?",
+      "It is helpful to classify tasks into urgent and non-urgent categories.",
+      "The manager asked us to classify the documents before archiving them."
     ],
     "synonyms": [
-      "complication",
-      "intricacy",
-      "difficulty"
+      "categorize",
+      "group",
+      "sort",
+      "organize"
     ],
-    "memory_tip": "Think of 'complexity' as a puzzle with too many pieces. When things get hard to manage because they are connected, that is complexity!"
+    "memory_tip": "Think of putting clothes into different classes or groups in your closet. When you classify, you sort things into clear classes!"
   }
 }
