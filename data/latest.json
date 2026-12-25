@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-24",
-  "word": "classify",
+  "date": "2026-12-25",
+  "word": "edit",
   "lesson": {
-    "word": "classify",
-    "pronunciation": "klas-uh-fy",
-    "meaning": "To arrange things into groups or categories based on their shared qualities.",
+    "word": "edit",
+    "pronunciation": "eh-dit",
+    "meaning": "To check and make changes to a text, video, or document to make it better and correct mistakes.",
     "examples": [
-      "We need to classify these customer feedback emails by department.",
-      "How should we classify the new expenses in our monthly report?",
-      "Can you help me classify the incoming support tickets by priority?",
-      "It is helpful to classify tasks into urgent and non-urgent categories.",
-      "The manager asked us to classify the documents before archiving them."
+      "Please edit this report before I send it to the client.",
+      "Can you help me edit my presentation slides for the afternoon meeting?",
+      "I need some time to edit the email draft you shared with me.",
+      "She is busy editing the project proposal right now.",
+      "Let's sit together to edit the final document."
     ],
     "synonyms": [
-      "categorize",
-      "group",
-      "sort",
-      "organize"
+      "modify",
+      "revise",
+      "correct",
+      "update"
     ],
-    "memory_tip": "Think of putting clothes into different classes or groups in your closet. When you classify, you sort things into clear classes!"
+    "memory_tip": "Think of 'EDIT' as 'Erase, Do It Twice' — you check your work and make changes to make it perfect!"
   }
 }
