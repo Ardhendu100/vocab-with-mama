@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-25",
-  "word": "edit",
+  "date": "2026-12-26",
+  "word": "frequency",
   "lesson": {
-    "word": "edit",
-    "pronunciation": "eh-dit",
-    "meaning": "To check and make changes to a text, video, or document to make it better and correct mistakes.",
+    "word": "frequency",
+    "pronunciation": "free-kwun-see",
+    "meaning": "How often something happens or is done.",
     "examples": [
-      "Please edit this report before I send it to the client.",
-      "Can you help me edit my presentation slides for the afternoon meeting?",
-      "I need some time to edit the email draft you shared with me.",
-      "She is busy editing the project proposal right now.",
-      "Let's sit together to edit the final document."
+      "We need to increase the frequency of our team sync-ups.",
+      "Could you check the frequency of these system errors?",
+      "The frequency of our client meetings depends on the project size.",
+      "I need to check the train frequency before planning my office commute.",
+      "We should monitor the frequency of customer complaints."
     ],
     "synonyms": [
-      "modify",
-      "revise",
-      "correct",
-      "update"
+      "rate",
+      "regularity",
+      "oftenness",
+      "repetition"
     ],
-    "memory_tip": "Think of 'EDIT' as 'Erase, Do It Twice' — you check your work and make changes to make it perfect!"
+    "memory_tip": "Think of the root word 'frequent'. If something happens frequently, its 'frequency' is high!"
   }
 }
