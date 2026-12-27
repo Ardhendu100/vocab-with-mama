@@ -134,6 +134,7 @@
     "complexity",
     "classify",
     "edit",
-    "frequency"
+    "frequency",
+    "volume"
   ]
 }

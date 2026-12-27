@@ -1,23 +1,23 @@
 {
-  "date": "2026-12-26",
-  "word": "frequency",
+  "date": "2026-12-27",
+  "word": "volume",
   "lesson": {
-    "word": "frequency",
-    "pronunciation": "free-kwun-see",
-    "meaning": "How often something happens or is done.",
+    "word": "volume",
+    "pronunciation": "vol-yoom",
+    "meaning": "The amount or loudness of sound, or the total amount and size of something.",
     "examples": [
-      "We need to increase the frequency of our team sync-ups.",
-      "Could you check the frequency of these system errors?",
-      "The frequency of our client meetings depends on the project size.",
-      "I need to check the train frequency before planning my office commute.",
-      "We should monitor the frequency of customer complaints."
+      "Could you please increase the volume a little bit so I can hear the presentation clearly?",
+      "Our sales volume has increased significantly in the last quarter.",
+      "Please lower your volume during the meeting as others are trying to speak.",
+      "We need to handle a large volume of customer requests today.",
+      "Check your microphone volume before you join the online conference call."
     ],
     "synonyms": [
-      "rate",
-      "regularity",
-      "oftenness",
-      "repetition"
+      "loudness",
+      "amount",
+      "quantity",
+      "capacity"
     ],
-    "memory_tip": "Think of the root word 'frequent'. If something happens frequently, its 'frequency' is high!"
+    "memory_tip": "Think of turning up the dial on your music player to increase the loudness (volume), or counting how many books fit in a box (amount)."
   }
 }
