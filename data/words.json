@@ -135,6 +135,7 @@
     "classify",
     "edit",
     "frequency",
-    "volume"
+    "volume",
+    "prioritize"
   ]
 }

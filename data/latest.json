@@ -1,23 +1,22 @@
 {
-  "date": "2026-12-27",
-  "word": "volume",
+  "date": "2026-12-28",
+  "word": "prioritize",
   "lesson": {
-    "word": "volume",
-    "pronunciation": "vol-yoom",
-    "meaning": "The amount or loudness of sound, or the total amount and size of something.",
+    "word": "prioritize",
+    "pronunciation": "prai-OR-uh-taiz",
+    "meaning": "To decide which things are most important so you can do them first.",
     "examples": [
-      "Could you please increase the volume a little bit so I can hear the presentation clearly?",
-      "Our sales volume has increased significantly in the last quarter.",
-      "Please lower your volume during the meeting as others are trying to speak.",
-      "We need to handle a large volume of customer requests today.",
-      "Check your microphone volume before you join the online conference call."
+      "We need to prioritize our tasks for this week's project.",
+      "In meetings, it is helpful to prioritize the most urgent client issues.",
+      "I like to prioritize my morning hours for important work.",
+      "Can you help me prioritize these action items before the call?",
+      "Good managers know how to prioritize work for their team."
     ],
     "synonyms": [
-      "loudness",
-      "amount",
-      "quantity",
-      "capacity"
+      "arrange",
+      "focus",
+      "order"
     ],
-    "memory_tip": "Think of turning up the dial on your music player to increase the loudness (volume), or counting how many books fit in a box (amount)."
+    "memory_tip": "Think of 'prior' (comes first). To prioritize means putting the most important things first!"
   }
 }
