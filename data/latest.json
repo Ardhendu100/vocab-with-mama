@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-28",
-  "word": "prioritize",
+  "date": "2026-12-29",
+  "word": "instruction",
   "lesson": {
-    "word": "prioritize",
-    "pronunciation": "prai-OR-uh-taiz",
-    "meaning": "To decide which things are most important so you can do them first.",
+    "word": "instruction",
+    "pronunciation": "in-STRUKS-shun",
+    "meaning": "Detailed information or a command on how to do or use something.",
     "examples": [
-      "We need to prioritize our tasks for this week's project.",
-      "In meetings, it is helpful to prioritize the most urgent client issues.",
-      "I like to prioritize my morning hours for important work.",
-      "Can you help me prioritize these action items before the call?",
-      "Good managers know how to prioritize work for their team."
+      "Please read the instruction carefully before starting the task.",
+      "The manager gave clear instructions for the meeting tomorrow.",
+      "Follow the safety instructions to avoid any mistakes.",
+      "Can you repeat the instruction about the project deadline?",
+      "I need some instruction on how to use this new software."
     ],
     "synonyms": [
-      "arrange",
-      "focus",
-      "order"
+      "direction",
+      "guideline",
+      "command"
     ],
-    "memory_tip": "Think of 'prior' (comes first). To prioritize means putting the most important things first!"
+    "memory_tip": "Think of 'construction'—just like you need a plan to build a house, you need an 'instruction' to do a task right!"
   }
 }

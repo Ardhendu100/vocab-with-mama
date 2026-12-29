@@ -136,6 +136,7 @@
     "edit",
     "frequency",
     "volume",
-    "prioritize"
+    "prioritize",
+    "instruction"
   ]
 }
