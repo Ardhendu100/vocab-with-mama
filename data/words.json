@@ -137,6 +137,7 @@
     "frequency",
     "volume",
     "prioritize",
-    "instruction"
+    "instruction",
+    "reinforce"
   ]
 }

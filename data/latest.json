@@ -1,22 +1,23 @@
 {
-  "date": "2026-12-29",
-  "word": "instruction",
+  "date": "2026-12-30",
+  "word": "reinforce",
   "lesson": {
-    "word": "instruction",
-    "pronunciation": "in-STRUKS-shun",
-    "meaning": "Detailed information or a command on how to do or use something.",
+    "word": "reinforce",
+    "pronunciation": "ree-in-FORS",
+    "meaning": "To make an idea, rule, or structure stronger.",
     "examples": [
-      "Please read the instruction carefully before starting the task.",
-      "The manager gave clear instructions for the meeting tomorrow.",
-      "Follow the safety instructions to avoid any mistakes.",
-      "Can you repeat the instruction about the project deadline?",
-      "I need some instruction on how to use this new software."
+      "I want to reinforce this point in our next team meeting.",
+      "Good feedback from clients helps reinforce our team's confidence.",
+      "Let's add more data to the presentation to reinforce our proposal.",
+      "The manager used real-life examples to reinforce the new policy.",
+      "We need to reinforce our commitment to quality before the project launch."
     ],
     "synonyms": [
-      "direction",
-      "guideline",
-      "command"
+      "strengthen",
+      "support",
+      "boost",
+      "back up"
     ],
-    "memory_tip": "Think of 'construction'—just like you need a plan to build a house, you need an 'instruction' to do a task right!"
+    "memory_tip": "Think of putting 'force' into something again and again to make it super strong!"
   }
 }
