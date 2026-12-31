@@ -138,6 +138,7 @@
     "volume",
     "prioritize",
     "instruction",
-    "reinforce"
+    "reinforce",
+    "dependable"
   ]
 }
