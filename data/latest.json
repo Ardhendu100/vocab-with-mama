@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-31",
-  "word": "dependable",
+  "date": "2027-01-01",
+  "word": "calculate",
   "lesson": {
-    "word": "dependable",
-    "pronunciation": "di-pen-duh-buhl",
-    "meaning": "Able to be trusted to do what you are supposed to do.",
+    "word": "calculate",
+    "pronunciation": "kal-kyu-layt",
+    "meaning": "To find a number or amount using math, or to guess something carefully based on facts.",
     "examples": [
-      "Rahul is a very dependable team member who always finishes his work on time.",
-      "We need to find a dependable vendor for our office supplies.",
-      "She is my most dependable colleague in urgent situations.",
-      "Can we rely on this data? Is the source dependable?",
-      "He is a dependable person you can call whenever you need help at work."
+      "Let me calculate the total cost for the new project.",
+      "Can you calculate how much time we need to finish this report?",
+      "We need to calculate the risks before launching the new product.",
+      "Please calculate the travel expenses for your business trip.",
+      "It is hard to calculate exact sales for the next quarter."
     ],
     "synonyms": [
-      "reliable",
-      "trustworthy",
-      "consistent"
+      "compute",
+      "figure out",
+      "estimate"
     ],
-    "memory_tip": "Think of 'depend'—if you can always depend on someone, they are dependable!"
+    "memory_tip": "Think of a calculator! When you need to find a total quickly, you use a calculator to 'calculate'."
   }
 }
