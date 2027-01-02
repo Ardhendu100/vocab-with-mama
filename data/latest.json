@@ -1,22 +1,23 @@
 {
-  "date": "2027-01-01",
-  "word": "calculate",
+  "date": "2027-01-02",
+  "word": "investigation",
   "lesson": {
-    "word": "calculate",
-    "pronunciation": "kal-kyu-layt",
-    "meaning": "To find a number or amount using math, or to guess something carefully based on facts.",
+    "word": "investigation",
+    "pronunciation": "in-ves-ti-GAY-shun",
+    "meaning": "A careful and detailed study or search to find out the facts about something.",
     "examples": [
-      "Let me calculate the total cost for the new project.",
-      "Can you calculate how much time we need to finish this report?",
-      "We need to calculate the risks before launching the new product.",
-      "Please calculate the travel expenses for your business trip.",
-      "It is hard to calculate exact sales for the next quarter."
+      "The manager started an investigation into the delayed project delivery.",
+      "We need more data before we can begin a full investigation.",
+      "The police are conducting an investigation into the office security breach.",
+      "Our team did a quick investigation to find the root cause of the error.",
+      "The client wants a clear update on the quality investigation."
     ],
     "synonyms": [
-      "compute",
-      "figure out",
-      "estimate"
+      "inquiry",
+      "probe",
+      "examination",
+      "check"
     ],
-    "memory_tip": "Think of a calculator! When you need to find a total quickly, you use a calculator to 'calculate'."
+    "memory_tip": "Think of 'investigation' as investing your time to find the truth!"
   }
 }
